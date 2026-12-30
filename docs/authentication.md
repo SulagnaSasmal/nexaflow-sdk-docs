@@ -1,5 +1,7 @@
 # Authentication
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 The NexaFlow SDK authenticates all requests to the control plane using an API key. This guide explains how to manage keys, apply the principle of least privilege using key scopes, and handle credentials safely in production.
 
 ---

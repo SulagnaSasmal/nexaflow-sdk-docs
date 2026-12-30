@@ -1,5 +1,7 @@
 # Core Concepts
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 Understanding NexaFlow requires a clear mental model of five things: workflows, triggers, steps, actions, and runs. This page explains each concept and how they connect.
 
 ---
